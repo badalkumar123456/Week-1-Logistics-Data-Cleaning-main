@@ -1,0 +1,189 @@
+=== FIRST FIVE RECORDS ===
+                                                                               0                                                    1                                               2                                                                 3                                  4
+ID                                                                             1                                                    3                                               4                                                                15                                 16
+Project Code                                                          100-CI-T01                                           108-VN-T01                                      100-CI-T01                                                        108-VN-T01                         108-VN-T01
+PQ #                                                              Pre-PQ Process                                       Pre-PQ Process                                  Pre-PQ Process                                                    Pre-PQ Process                     Pre-PQ Process
+PO / SO #                                                                 SCMS-4                                              SCMS-13                                         SCMS-20                                                           SCMS-78                            SCMS-81
+ASN/DN #                                                                   ASN-8                                               ASN-85                                          ASN-14                                                            ASN-50                             ASN-55
+Country                                                            Côte d'Ivoire                                              Vietnam                                   Côte d'Ivoire                                                           Vietnam                            Vietnam
+Managed By                                                              PMO - US                                             PMO - US                                        PMO - US                                                          PMO - US                           PMO - US
+Fulfill Via                                                          Direct Drop                                          Direct Drop                                     Direct Drop                                                       Direct Drop                        Direct Drop
+Vendor INCO Term                                                             EXW                                                  EXW                                             FCA                                                               EXW                                EXW
+Shipment Mode                                                                Air                                                  Air                                             Air                                                               Air                                Air
+PQ First Sent to Client Date                                      Pre-PQ Process                                       Pre-PQ Process                                  Pre-PQ Process                                                    Pre-PQ Process                     Pre-PQ Process
+PO Sent to Vendor Date                                         Date Not Captured                                    Date Not Captured                               Date Not Captured                                                 Date Not Captured                  Date Not Captured
+Scheduled Delivery Date                                                 2-Jun-06                                            14-Nov-06                                       27-Aug-06                                                          1-Sep-06                          11-Aug-06
+Delivered to Client Date                                                2-Jun-06                                            14-Nov-06                                       27-Aug-06                                                          1-Sep-06                          11-Aug-06
+Delivery Recorded Date                                                  2-Jun-06                                            14-Nov-06                                       27-Aug-06                                                          1-Sep-06                          11-Aug-06
+Product Group                                                               HRDT                                                  ARV                                            HRDT                                                               ARV                                ARV
+Sub Classification                                                      HIV test                                            Pediatric                                        HIV test                                                             Adult                              Adult
+Vendor                                               RANBAXY Fine Chemicals LTD.                             Aurobindo Pharma Limited                            Abbott GmbH & Co. KG  SUN PHARMACEUTICAL INDUSTRIES LTD (RANBAXY LABORATORIES LIMITED)           Aurobindo Pharma Limited
+Item Description              HIV, Reveal G3 Rapid HIV-1 Antibody Test, 30 Tests  Nevirapine 10mg/ml, oral suspension, Bottle, 240 ml  HIV 1/2, Determine Complete HIV Kit, 100 Tests                                Lamivudine 150mg, tablets, 60 Tabs  Stavudine 30mg, capsules, 60 Caps
+Molecule/Test Type                      HIV, Reveal G3 Rapid HIV-1 Antibody Test                                           Nevirapine             HIV 1/2, Determine Complete HIV Kit                                                        Lamivudine                          Stavudine
+Brand                                                                     Reveal                                              Generic                                       Determine                                                           Generic                            Generic
+Dosage                                                                       NaN                                              10mg/ml                                             NaN                                                             150mg                               30mg
+Dosage Form                                                             Test kit                                      Oral suspension                                        Test kit                                                            Tablet                            Capsule
+Unit of Measure (Per Pack)                                                    30                                                  240                                             100                                                                60                                 60
+Line Item Quantity                                                            19                                                 1000                                             500                                                             31920                              38000
+Line Item Value                                                            551.0                                               6200.0                                         40000.0                                                          127360.8                           121600.0
+Pack Price                                                                  29.0                                                  6.2                                            80.0                                                              3.99                                3.2
+Unit Price                                                                  0.97                                                 0.03                                             0.8                                                              0.07                               0.05
+Manufacturing Site                                    Ranbaxy Fine Chemicals LTD                            Aurobindo Unit III, India                   ABBVIE GmbH & Co.KG Wiesbaden                                     Ranbaxy, Paonta Shahib, India          Aurobindo Unit III, India
+First Line Designation                                                       Yes                                                  Yes                                             Yes                                                               Yes                                Yes
+Weight (Kilograms)                                                            13                                                  358                                             171                                                              1855                               7590
+Freight Cost (USD)                                                        780.34                                               4521.5                                         1653.78                                                          16007.06                           45450.08
+Line Item Insurance (USD)                                                    NaN                                                  NaN                                             NaN                                                               NaN                                NaN
+
+=== LAST FIVE RECORDS ===
+                                                                                                  10319                                              10320                                                                               10321                                              10322                                                        10323
+ID                                                                                                86818                                              86819                                                                               86821                                              86822                                                        86823
+Project Code                                                                                 103-ZW-T30                                         104-CI-T30                                                                          110-ZM-T30                                         200-ZW-T30                                                   103-ZW-T30
+PQ #                                                                                          FPQ-15197                                          FPQ-15259                                                                           FPQ-14784                                          FPQ-16523                                                    FPQ-15197
+PO / SO #                                                                                      SO-50020                                           SO-50102                                                                            SO-49600                                           SO-51680                                                     SO-50022
+ASN/DN #                                                                                        DN-4307                                            DN-4313                                                                             DN-4316                                            DN-4334                                                      DN-4336
+Country                                                                                        Zimbabwe                                      Côte d'Ivoire                                                                              Zambia                                           Zimbabwe                                                     Zimbabwe
+Managed By                                                                                     PMO - US                                           PMO - US                                                                            PMO - US                                           PMO - US                                                     PMO - US
+Fulfill Via                                                                                    From RDC                                           From RDC                                                                            From RDC                                           From RDC                                                     From RDC
+Vendor INCO Term                                                                         N/A - From RDC                                     N/A - From RDC                                                                      N/A - From RDC                                     N/A - From RDC                                               N/A - From RDC
+Shipment Mode                                                                                     Truck                                              Truck                                                                               Truck                                              Truck                                                        Truck
+PQ First Sent to Client Date                                                                   10/16/14                                           10/24/14                                                                             8/12/14                                             7/1/15                                                     10/16/14
+PO Sent to Vendor Date                                                                   N/A - From RDC                                     N/A - From RDC                                                                      N/A - From RDC                                     N/A - From RDC                                               N/A - From RDC
+Scheduled Delivery Date                                                                       31-Jul-15                                          31-Jul-15                                                                           31-Aug-15                                           9-Sep-15                                                    31-Aug-15
+Delivered to Client Date                                                                      15-Jul-15                                           6-Aug-15                                                                           25-Aug-15                                           4-Aug-15                                                     4-Aug-15
+Delivery Recorded Date                                                                        20-Jul-15                                           7-Aug-15                                                                            3-Sep-15                                          11-Aug-15                                                    11-Aug-15
+Product Group                                                                                       ARV                                                ARV                                                                                 ARV                                                ARV                                                          ARV
+Sub Classification                                                                            Pediatric                                              Adult                                                                               Adult                                              Adult                                                    Pediatric
+Vendor                                                                                    SCMS from RDC                                      SCMS from RDC                                                                       SCMS from RDC                                      SCMS from RDC                                                SCMS from RDC
+Item Description              Lamivudine/Nevirapine/Zidovudine 30/50/60mg, dispersible tablets, 60 Tabs  Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs  Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate 600/300/300mg, tablets, 30 Tabs  Lamivudine/Zidovudine 150/300mg, tablets, 60 Tabs  Lamivudine/Zidovudine 30/60mg, dispersible tablets, 60 Tabs
+Molecule/Test Type                                                     Lamivudine/Nevirapine/Zidovudine                              Lamivudine/Zidovudine                                  Efavirenz/Lamivudine/Tenofovir Disoproxil Fumarate                              Lamivudine/Zidovudine                                        Lamivudine/Zidovudine
+Brand                                                                                           Generic                                            Generic                                                                             Generic                                            Generic                                                      Generic
+Dosage                                                                                       30/50/60mg                                          150/300mg                                                                       600/300/300mg                                          150/300mg                                                      30/60mg
+Dosage Form                                                           Chewable/dispersible tablet - FDC                                       Tablet - FDC                                                                        Tablet - FDC                                       Tablet - FDC                            Chewable/dispersible tablet - FDC
+Unit of Measure (Per Pack)                                                                           60                                                 60                                                                                  30                                                 60                                                           60
+Line Item Quantity                                                                               166571                                              21072                                                                              514526                                              17465                                                        36639
+Line Item Value                                                                                599655.6                                          137389.44                                                                          5140114.74                                           113871.8                                                     72911.61
+Pack Price                                                                                          3.6                                               6.52                                                                                9.99                                               6.52                                                         1.99
+Unit Price                                                                                         0.06                                               0.11                                                                                0.33                                               0.11                                                         0.03
+Manufacturing Site                                                           Mylan,  H-12 & H-13, India                       Hetero Unit III Hyderabad IN                                                       Cipla Ltd A-42 MIDC Mahar. IN                     Mylan (formerly Matrix) Nashik                                            Cipla, Goa, India
+First Line Designation                                                                               No                                                 No                                                                                  No                                                Yes                                                           No
+Weight (Kilograms)                                                              See DN-4307 (ID#:83920)                            See DN-4313 (ID#:83921)                                                          Weight Captured Separately                                               1392                                   Weight Captured Separately
+Freight Cost (USD)                                                              See DN-4307 (ID#:83920)                            See DN-4313 (ID#:83921)                                                  Freight Included in Commodity Cost                 Freight Included in Commodity Cost                           Freight Included in Commodity Cost
+Line Item Insurance (USD)                                                                        705.79                                             161.71                                                                             5284.04                                             134.03                                                        85.82
+
+=== SHAPE ===
+Rows: 10,324  Columns: 33
+
+=== COLUMN NAMES ===
+ID
+Project Code
+PQ #
+PO / SO #
+ASN/DN #
+Country
+Managed By
+Fulfill Via
+Vendor INCO Term
+Shipment Mode
+PQ First Sent to Client Date
+PO Sent to Vendor Date
+Scheduled Delivery Date
+Delivered to Client Date
+Delivery Recorded Date
+Product Group
+Sub Classification
+Vendor
+Item Description
+Molecule/Test Type
+Brand
+Dosage
+Dosage Form
+Unit of Measure (Per Pack)
+Line Item Quantity
+Line Item Value
+Pack Price
+Unit Price
+Manufacturing Site
+First Line Designation
+Weight (Kilograms)
+Freight Cost (USD)
+Line Item Insurance (USD)
+
+=== DATA TYPES ===
+ID                                int64
+Project Code                        str
+PQ #                                str
+PO / SO #                           str
+ASN/DN #                            str
+Country                             str
+Managed By                          str
+Fulfill Via                         str
+Vendor INCO Term                    str
+Shipment Mode                       str
+PQ First Sent to Client Date        str
+PO Sent to Vendor Date              str
+Scheduled Delivery Date             str
+Delivered to Client Date            str
+Delivery Recorded Date              str
+Product Group                       str
+Sub Classification                  str
+Vendor                              str
+Item Description                    str
+Molecule/Test Type                  str
+Brand                               str
+Dosage                              str
+Dosage Form                         str
+Unit of Measure (Per Pack)        int64
+Line Item Quantity                int64
+Line Item Value                 float64
+Pack Price                      float64
+Unit Price                      float64
+Manufacturing Site                  str
+First Line Designation              str
+Weight (Kilograms)                  str
+Freight Cost (USD)                  str
+Line Item Insurance (USD)       float64
+
+=== MEMORY USAGE ===
+16.03 MB
+
+=== DATAFRAME INFO ===
+<class 'pandas.DataFrame'>
+RangeIndex: 10324 entries, 0 to 10323
+Data columns (total 33 columns):
+ #   Column                        Non-Null Count  Dtype  
+---  ------                        --------------  -----  
+ 0   ID                            10324 non-null  int64  
+ 1   Project Code                  10324 non-null  str    
+ 2   PQ #                          10324 non-null  str    
+ 3   PO / SO #                     10324 non-null  str    
+ 4   ASN/DN #                      10324 non-null  str    
+ 5   Country                       10324 non-null  str    
+ 6   Managed By                    10324 non-null  str    
+ 7   Fulfill Via                   10324 non-null  str    
+ 8   Vendor INCO Term              10324 non-null  str    
+ 9   Shipment Mode                 9964 non-null   str    
+ 10  PQ First Sent to Client Date  10324 non-null  str    
+ 11  PO Sent to Vendor Date        10324 non-null  str    
+ 12  Scheduled Delivery Date       10324 non-null  str    
+ 13  Delivered to Client Date      10324 non-null  str    
+ 14  Delivery Recorded Date        10324 non-null  str    
+ 15  Product Group                 10324 non-null  str    
+ 16  Sub Classification            10324 non-null  str    
+ 17  Vendor                        10324 non-null  str    
+ 18  Item Description              10324 non-null  str    
+ 19  Molecule/Test Type            10324 non-null  str    
+ 20  Brand                         10324 non-null  str    
+ 21  Dosage                        8588 non-null   str    
+ 22  Dosage Form                   10324 non-null  str    
+ 23  Unit of Measure (Per Pack)    10324 non-null  int64  
+ 24  Line Item Quantity            10324 non-null  int64  
+ 25  Line Item Value               10324 non-null  float64
+ 26  Pack Price                    10324 non-null  float64
+ 27  Unit Price                    10324 non-null  float64
+ 28  Manufacturing Site            10324 non-null  str    
+ 29  First Line Designation        10324 non-null  str    
+ 30  Weight (Kilograms)            10324 non-null  str    
+ 31  Freight Cost (USD)            10324 non-null  str    
+ 32  Line Item Insurance (USD)     10037 non-null  float64
+dtypes: float64(4), int64(3), str(26)
+memory usage: 16.0 MB

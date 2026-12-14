@@ -1,0 +1,9 @@
+This Week 1 project of the Logistics Data Science Analyst Internship focuses on data collection and cleaning strategies in logistics. I worked with the Supply Chain Shipment Pricing Data published by USAID, a real record of 10,324 health commodity shipment lines delivered to 43 countries, with 33 columns covering vendors, shipment modes, delivery dates, weights, freight costs and insurance.
+
+I used Python with Pandas, NumPy and Matplotlib, and generated the Word report with python-docx. The workflow has three scripts for collection, exploration and cleaning. The collection script downloads a pinned public copy of the dataset and verifies its checksum, so the results can be reproduced.
+
+The main challenge was that missing information was often hidden as text. Columns that should contain numbers or dates held entries such as "Date Not Captured", "Freight Included in Commodity Cost" or a reference to another shipment line. Instead of filling these with averages, which would have invented costs or counted freight twice, I converted them to true null values and preserved their meaning in separate status and reference columns.
+
+I also standardised column names, corrected spacing and encoding faults in 94 cells, parsed five date columns, labelled 360 unknown shipment modes, and estimated 287 blank insurance values from yearly insurance rates, with a flag on every estimate. No exact duplicates were found. Suspicious records, such as zero values and illogical date orders, were flagged rather than deleted.
+
+The final analysis-ready dataset keeps all 10,324 rows, has 46 columns and passed validation after reloading. I learned that good data cleaning means understanding why a value is missing before deciding what to do with it, and documenting every assumption clearly.

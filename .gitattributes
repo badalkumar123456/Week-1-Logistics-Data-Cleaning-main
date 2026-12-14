@@ -1,0 +1,2 @@
+# keep the raw file byte-for-byte so its checksum stays valid
+*.csv -text

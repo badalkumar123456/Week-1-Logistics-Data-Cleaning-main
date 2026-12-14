@@ -1,0 +1,26 @@
+{
+  "rows": 10324,
+  "columns": 33,
+  "default_missing_total": 2383,
+  "default_missing": {
+    "Shipment Mode": 360,
+    "Dosage": 1736,
+    "Line Item Insurance (USD)": 287
+  },
+  "placeholder_missing_total": 18874,
+  "placeholder_missing": {
+    "PO Sent to Vendor Date": 5732,
+    "Freight Cost (USD)": 4126,
+    "Weight (Kilograms)": 3952,
+    "PQ First Sent to Client Date": 2681,
+    "Dosage": 1736,
+    "Shipment Mode": 360,
+    "Line Item Insurance (USD)": 287
+  },
+  "exact_duplicates": 0,
+  "duplicates_ignoring_id": 4,
+  "duplicate_ids": 0,
+  "memory_mb": 16.03,
+  "countries": 43,
+  "vendors": 73
+}

@@ -1,0 +1,106 @@
+=== DIMENSIONS ===
+10324 rows x 33 columns
+
+=== MISSING (pandas default detection) ===
+Shipment Mode                 360
+Dosage                       1736
+Line Item Insurance (USD)     287
+
+=== BLANK / PLACEHOLDER VALUES (count, percent) ===
+                              count  percent
+PO Sent to Vendor Date         5732    55.52
+Freight Cost (USD)             4126    39.97
+Weight (Kilograms)             3952    38.28
+PQ First Sent to Client Date   2681    25.97
+Dosage                         1736    16.82
+Shipment Mode                   360     3.49
+Line Item Insurance (USD)       287     2.78
+
+=== DUPLICATES ===
+Exact: 0; ignoring ID: 4
+
+=== UNIQUE VALUES ===
+ID                              10324
+Project Code                      142
+PQ #                             1237
+PO / SO #                        6233
+ASN/DN #                         7030
+Country                            43
+Managed By                          4
+Fulfill Via                         2
+Vendor INCO Term                    8
+Shipment Mode                       5
+PQ First Sent to Client Date      765
+PO Sent to Vendor Date            897
+Scheduled Delivery Date          2006
+Delivered to Client Date         2093
+Delivery Recorded Date           2042
+Product Group                       5
+Sub Classification                  6
+Vendor                             73
+Item Description                  184
+Molecule/Test Type                 86
+Brand                              48
+Dosage                             55
+Dosage Form                        17
+Unit of Measure (Per Pack)         31
+Line Item Quantity               5065
+Line Item Value                  8741
+Pack Price                       1175
+Unit Price                        183
+Manufacturing Site                 88
+First Line Designation              2
+Weight (Kilograms)               4688
+Freight Cost (USD)               6733
+Line Item Insurance (USD)        6723
+
+=== NUMERIC STATISTICS ===
+                              count       mean        std  min      25%       50%        75%         max
+Unit of Measure (Per Pack)  10324.0      77.99      76.58  1.0    30.00     60.00      90.00     1000.00
+Line Item Quantity          10324.0   18332.53   40035.30  1.0   408.00   3000.00   17039.75   619999.00
+Line Item Value             10324.0  157650.57  345292.07  0.0  4314.59  30471.46  166447.14  5951990.40
+Pack Price                  10324.0      21.91      45.61  0.0     4.12      9.30      23.59     1345.64
+Unit Price                  10324.0       0.61       3.28  0.0     0.08      0.16       0.47      238.65
+Line Item Insurance (USD)   10037.0     240.12     500.19  0.0     6.51     47.04     252.40     7708.44
+
+=== CATEGORY DISTRIBUTIONS ===
+
+Shipment Mode
+Air            6113
+Truck          2830
+Air Charter     650
+Ocean           371
+N/A             360
+
+Fulfill Via
+From RDC       5404
+Direct Drop    4920
+
+Product Group
+ARV     8550
+HRDT    1728
+ANTM      22
+ACT       16
+MRDT       8
+
+Vendor INCO Term
+N/A - From RDC    5404
+EXW               2778
+DDP               1443
+FCA                397
+CIP                275
+DDU                 15
+DAP                  9
+CIF                  3
+
+Country
+South Africa     1406
+Nigeria          1194
+Côte d'Ivoire    1083
+Uganda            779
+Vietnam           688
+Zambia            683
+Haiti             655
+Mozambique        631
+Zimbabwe          538
+Tanzania          519

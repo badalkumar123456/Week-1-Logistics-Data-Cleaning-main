@@ -1,0 +1,152 @@
+{
+  "original_rows": 10324,
+  "original_columns": 33,
+  "cleaned_rows": 10324,
+  "cleaned_columns": 46,
+  "duplicates_removed": 0,
+  "remaining_duplicates": 0,
+  "text_cells_fixed": 94,
+  "insurance_imputed": 287,
+  "insurance_overall_fallback": 65,
+  "mode_unknown": 360,
+  "dosage_not_applicable": 1736,
+  "placeholder_before": 16491,
+  "remaining_nulls_all": 32249,
+  "remaining_nulls_main": 16491,
+  "remaining_nulls": {
+    "weight_kilograms_ref_id": 7879,
+    "freight_cost_usd_ref_id": 7879,
+    "po_sent_to_vendor_date": 5732,
+    "freight_cost_usd": 4126,
+    "weight_kilograms": 3952,
+    "pq_first_sent_to_client_date": 2681
+  },
+  "late_lines": 1186,
+  "on_time_percent": 88.51,
+  "checks": {
+    "Negative numeric values": 0,
+    "Quantity not above zero": 0,
+    "Value differs from quantity x pack price (over 1% + $1)": 0,
+    "Unit price differs from pack price / pack size (over 0.011)": 0,
+    "References pointing to a non-existent ID": 0,
+    "Zero value or zero pack price (flagged)": 18,
+    "Zero weight (flagged)": 1,
+    "Illogical date order (flagged)": 13,
+    "Rows in groups identical except ID (flagged)": 8
+  },
+  "weight_status": {
+    "Recorded": 6372,
+    "Recorded on another line": 2445,
+    "Weight Captured Separately": 1507
+  },
+  "freight_status": {
+    "Recorded": 6198,
+    "Recorded on another line": 2445,
+    "Freight Included in Commodity Cost": 1442,
+    "Invoiced Separately": 239
+  },
+  "types": [
+    [
+      "ID",
+      "id",
+      "int64"
+    ],
+    [
+      "PQ First Sent to Client Date",
+      "pq_first_sent_to_client_date",
+      "datetime64[us]"
+    ],
+    [
+      "PO Sent to Vendor Date",
+      "po_sent_to_vendor_date",
+      "datetime64[us]"
+    ],
+    [
+      "Scheduled Delivery Date",
+      "scheduled_delivery_date",
+      "datetime64[us]"
+    ],
+    [
+      "Delivered to Client Date",
+      "delivered_to_client_date",
+      "datetime64[us]"
+    ],
+    [
+      "Delivery Recorded Date",
+      "delivery_recorded_date",
+      "datetime64[us]"
+    ],
+    [
+      "Unit of Measure (Per Pack)",
+      "unit_of_measure_per_pack",
+      "int64"
+    ],
+    [
+      "Line Item Quantity",
+      "line_item_quantity",
+      "int64"
+    ],
+    [
+      "Line Item Value",
+      "line_item_value",
+      "float64"
+    ],
+    [
+      "Pack Price",
+      "pack_price",
+      "float64"
+    ],
+    [
+      "Unit Price",
+      "unit_price",
+      "float64"
+    ],
+    [
+      "Line Item Insurance (USD)",
+      "line_item_insurance_usd",
+      "float64"
+    ],
+    [
+      "Weight (Kilograms)",
+      "weight_kilograms",
+      "float64"
+    ],
+    [
+      "Freight Cost (USD)",
+      "freight_cost_usd",
+      "float64"
+    ]
+  ],
+  "mode_summary": [
+    {
+      "mode": "Air",
+      "lines": 6113,
+      "on_time": 90.4,
+      "median_freight": 4764.16
+    },
+    {
+      "mode": "Air Charter",
+      "lines": 650,
+      "on_time": 88.5,
+      "median_freight": 15322.73
+    },
+    {
+      "mode": "Ocean",
+      "lines": 371,
+      "on_time": 82.5,
+      "median_freight": 9520.98
+    },
+    {
+      "mode": "Truck",
+      "lines": 2830,
+      "on_time": 83.9,
+      "median_freight": 5985.84
+    },
+    {
+      "mode": "Unknown",
+      "lines": 360,
+      "on_time": 98.9,
+      "median_freight": 2921.0
+    }
+  ]
+}

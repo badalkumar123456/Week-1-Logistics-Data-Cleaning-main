@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.DS_Store
+.ipynb_checkpoints/
+~$*.docx
+
+# Derived data is not redistributed (source licence: NoDerivatives). Recreate with data_cleaning.py
+output/cleaned_logistics_data.csv
